@@ -11,3 +11,7 @@ Coloque seus checkouts em tools, ui-libraries, blender ou visual-assets. Cada pa
 O programa grava verification.json e retorna 1 se faltar algum dos quatro relatórios ou se houver JSON inválido. Um relatório presente não garante compatibilidade. Para comparar arquivos em project, forneça existing-project-baseline.json com caminhos relativos como chaves e hashes SHA-256 como valores.
 
 Mantenha os relatórios locais. Eles podem conter caminhos e endereços de remotos. Não inclui plugins, modelos ou binários de terceiros.
+
+## Licença
+
+[MIT](LICENSE) · Copyright © 2026 LuizHenrickRF
